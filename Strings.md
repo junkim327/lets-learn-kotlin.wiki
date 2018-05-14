@@ -43,6 +43,19 @@ Therefore, there is no difference between these two strings. Both println() func
 ```
 We can remove leading whitespace with [trimMargin()](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.text/trim-margin.html) function:
 ```kotlin
-val rsNoLeadingWhitespace = 
+val rsNoLeadingWhitespace = """
+    |Hello, nice to meet you.
+    |My name is Junyoung Kim.
+    """.trimMargin()
+println(rsNoLeadingWhitespace)
 ```
+The println() function prints:
+```
+Hello, nice to meet you.
+My name is Junyoung Kim.
+```
+By default `|` is used as margin prefix, but you can choose another character and pass it as a parameter, like
+`
+trimMargin("#")
+`.
 
