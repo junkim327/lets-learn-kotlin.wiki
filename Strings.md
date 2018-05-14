@@ -15,7 +15,7 @@ for (c in s) {
 ```
 
 ## String Literals
-There are two kinds of string available in Kotlin - one is called **escaped strings** and the other is called **raw strings**.\
+There are two kinds of string available in Kotlin - one is called **escaped strings** and the other is called **raw strings**.
 ### Escaped Strings
 Escaped strings may or may not have escaped characters in them. We can simply think an escaped string as a Java string.
 ```kotlin
